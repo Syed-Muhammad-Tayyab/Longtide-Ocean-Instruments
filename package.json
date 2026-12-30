@@ -1,0 +1,26 @@
+{
+  "name": "longtide-ocean-instruments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Longtide Instruments, a concept maker of ocean buoys and gliders: four 3D instruments that follow your cursor, turn and come apart",
+  "type": "module",
+  "license": "MIT",
+  "author": "Syed Muhammad Tayyab (https://syed-m-tayyab-portfolio.netlify.app/)",
+  "homepage": "https://syed-muhammad-tayyab.github.io/Longtide-Ocean-Instruments/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Syed-Muhammad-Tayyab/Longtide-Ocean-Instruments.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
